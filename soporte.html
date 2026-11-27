@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta con DinoData para compartir sugerencias, proponer mejoras o recomendar especies para el catálogo.">
+  <title>Soporte y sugerencias | DinoData</title>
+  <meta property="og:title" content="Soporte y sugerencias | DinoData">
+  <meta property="og:description" content="Comparte ideas para mejorar DinoData o propone una especie para el catálogo.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DinoData">
+  <meta property="og:locale" content="es_ES">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Enlace visible al recibir foco para saltar directamente al contenido principal. -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <!-- Cabecera compartida del sitio con su identidad y la navegación principal. -->
+  <header class="site-header">
+    <!-- Marca enlazada a la página de inicio; el icono es decorativo. -->
+    <a class="brand" href="index.html" aria-label="DinoData, página de inicio"><span class="brand-mark" aria-hidden="true">D</span><span>DinoData<span class="brand-dot">.</span></span></a>
+    <!-- Menú principal accesible; aria-current señala esta página. -->
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="dinosaurios.html">Dinosaurios</a>
+      <a href="eras.html">Eras geológicas</a>
+      <a href="extinciones.html">Extinciones</a>
+      <a href="soporte.html" aria-current="page">Soporte</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="page-shell">
+    <section class="page-intro">
+      <p class="eyebrow">DinoData · Participa</p>
+      <h1>Soporte y sugerencias</h1>
+      <p>¿Has encontrado algo que mejorar o te gustaría ver otra especie en el catálogo? Cuéntanos tu idea.</p>
+    </section>
+
+    <section class="support-panel" aria-labelledby="formulario-titulo">
+      <div class="support-heading">
+        <p class="eyebrow">Buzón de ideas</p>
+        <h2 id="formulario-titulo">Comparte tu propuesta</h2>
+        <p>Elige el tipo de mensaje y describe tu sugerencia. Si propones una especie, puedes indicar su nombre. Este formulario también aplica las reglas de validación de la práctica 4.1.</p>
+      </div>
+
+      <p class="support-notice" id="estado-envio" role="status" aria-live="polite">
+        La validación se realiza en este dispositivo. El formulario no envía ni guarda datos.
+      </p>
+
+      <form class="support-form" aria-describedby="estado-envio" novalidate>
+        <div class="form-field form-field-wide">
+          <label for="nombre">Tu nombre <span>(opcional)</span></label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="tipo-mensaje">Tipo de mensaje</label>
+          <select id="tipo-mensaje" name="tipo-mensaje">
+            <option value="mejora">Sugerencia de mejora</option>
+            <option value="especie">Propuesta de una especie</option>
+            <option value="consulta">Ayuda de soporte</option>
+          </select>
+        </div>
+        <div class="form-field" id="campo-tipo-mejora" hidden>
+          <label for="tipo-mejora">¿Qué tipo de mejora quieres sugerir?</label>
+          <select id="tipo-mejora" name="tipo-mejora" required disabled>
+            <option value="">Selecciona una opción</option>
+            <option value="estetica">Estética o diseño</option>
+            <option value="ortografia">Ortografía o redacción</option>
+            <option value="datos">Corrección de datos paleontológicos</option>
+            <option value="navegacion">Navegación o accesibilidad</option>
+            <option value="otra">Otra mejora</option>
+          </select>
+        </div>
+        <div class="form-field" id="campo-tipo-soporte" hidden>
+          <label for="tipo-soporte">¿Con qué necesitas ayuda?</label>
+          <select id="tipo-soporte" name="tipo-soporte" required disabled>
+            <option value="">Selecciona una opción</option>
+            <option value="problema-tecnico">Problema técnico o de visualización</option>
+            <option value="buscar-especie">No encuentro una especie o información</option>
+            <option value="enlace">Enlace o recurso que no funciona</option>
+            <option value="consulta-contenido">Duda sobre el contenido</option>
+            <option value="otro">Otro motivo</option>
+          </select>
+        </div>
+        <div class="form-field" id="campo-especie" hidden>
+          <label for="especie">Especie que propones <span>(opcional)</span></label>
+          <input id="especie" name="especie" type="text" placeholder="Por ejemplo, Velociraptor mongoliensis" disabled>
+        </div>
+        <fieldset class="form-field form-field-wide support-fieldset">
+          <legend>Datos para validar el formulario</legend>
+          <div class="support-form-grid">
+            <div class="form-field">
+              <label for="correo">Correo electrónico <span>(obligatorio)</span></label>
+              <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="correo-ayuda">
+              <small class="field-hint" id="correo-ayuda">Introduce una dirección válida, por ejemplo nombre@dominio.es.</small>
+            </div>
+            <div class="form-field">
+              <label for="telefono">Teléfono <span>(obligatorio)</span></label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" pattern="\+?[0-9][0-9 .()-]{5,18}[0-9]" required aria-describedby="telefono-ayuda">
+              <small class="field-hint" id="telefono-ayuda">Acepta números nacionales e internacionales, con o sin prefijo. Ejemplos: 666 777 888 o +1 (212) 555-0123.</small>
+            </div>
+            <div class="form-field">
+              <label for="nacimiento">Fecha de nacimiento <span>(obligatoria)</span></label>
+              <input id="nacimiento" name="nacimiento" type="date" autocomplete="bday" required aria-describedby="nacimiento-ayuda">
+              <small class="field-hint" id="nacimiento-ayuda">Debes tener al menos 18 años y la fecha no puede ser futura.</small>
+            </div>
+          </div>
+        </fieldset>
+        <div class="form-field form-field-wide">
+          <label for="mensaje">Tu sugerencia o consulta</label>
+          <textarea id="mensaje" name="mensaje" rows="6" required aria-describedby="mensaje-ayuda"></textarea>
+          <small class="field-hint" id="mensaje-ayuda">Describe la mejora, consulta o especie que quieres proponer.</small>
+        </div>
+        <div class="form-actions form-field-wide">
+          <button class="button button-dark" type="submit" disabled>Validar datos</button>
+          <button class="button button-outline" type="reset">Limpiar formulario</button>
+          <p>Validar no significa enviar: no hay un servidor conectado.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">D</span><span>DinoData<span class="brand-dot">.</span></span></a>
+    <p>Proyecto educativo · Información organizada para aprender sobre paleontología.</p>
+    <a href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a>
+  </footer>
+  <script src="js/soporte.js" defer></script>
+</body>
+</html>

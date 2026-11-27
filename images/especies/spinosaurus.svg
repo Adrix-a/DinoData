@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Spinosaurus junto a un río cretácico</title>
+  <desc id="desc">Ilustración original de un terópodo de hocico alargado y vela dorsal junto al agua, con vegetación y peces.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#a9c5c1"/>
+      <stop offset="1" stop-color="#ead8b4"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#709b91"/>
+      <stop offset="1" stop-color="#315f59"/>
+    </linearGradient>
+    <linearGradient id="hide" x2="0" y2="1">
+      <stop stop-color="#bd9864"/>
+      <stop offset="1" stop-color="#75543c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <circle cx="1270" cy="205" r="92" fill="#f2dfa9" opacity=".8"/>
+  <path d="M0 560q260-175 545-10t500-10 555-60v720H0Z" fill="#7e8d66"/>
+  <path d="M0 765q300-100 570 0t550-5 480-10v450H0Z" fill="url(#water)"/>
+  <path d="M0 780q330-80 620 0t510-4 470-15" fill="none" stroke="#b3c9aa" stroke-width="14" opacity=".7"/>
+  <g fill="#506c50">
+    <path d="M120 800 205 410l95 390h-60l-38-170-39 170Zm1210-35 105-455 112 455h-69l-44-180-45 180Z"/>
+    <path d="M176 570h88l-36-54h-31zm1168-70h109l-42-58h-29z"/>
+  </g>
+  <g fill="#8b9b66">
+    <path d="M54 900q-15-139 46-215 52 95 33 205 61-115 147-117-39 112-148 157 127-15 177 56-134 40-255-39Zm1160 10q8-134 88-203 34 104-8 201 88-93 166-76-63 100-174 120 118 8 151 81-129 19-223-55Z"/>
+  </g>
+  <ellipse cx="805" cy="945" rx="525" ry="52" fill="#263e36" opacity=".3"/>
+  <path d="M470 685 550 426l94 184 90-264 103 226 91-287 86 292 57-177 62 235-70 118Z" fill="#b87b4d" stroke="#533f32" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M506 737q86-78 220-66l198 35 167-83 160 1 124 43 54 68-87 30-120-20-103 40-44 157h-78l2-131-140 26-30 137h-78l14-150-153 11-95 119h-74l57-176-139-43-121 2-123-46 35-45 115 39Z" fill="url(#hide)" stroke="#473c31" stroke-width="14" stroke-linejoin="round"/>
+  <path d="m1222 652 160-50 150 22-27 40-146 13-84 39-66-12Z" fill="#bd9864" stroke="#473c31" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m1498 624 85 10-90 18-87-6 28-14Z" fill="#e1cf9f"/>
+  <circle cx="1478" cy="614" r="9" fill="#293d34"/>
+  <path d="m1451 654 104-2-16 12-84 2Z" fill="#473c31"/>
+  <path d="m837 741 54 25m-126-16 51 24m132-61 45 21m86-55 44 17" stroke="#e0c393" stroke-width="12" stroke-linecap="round"/>
+  <path d="M620 910q-10 92 2 161l-4 43h85l6-41q17-83 30-153m205-25q48 91 55 175l5 44h87l-6-52q-8-94-55-188" fill="#75543c" stroke="#473c31" stroke-width="12"/>
+  <path d="M255 1013q50-39 106 0-56 39-106 0Zm97-26 20 26-20 26" fill="#d0bc7f" stroke="#405c52" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M1120 1078q42-31 81 0-41 31-81 0Zm72-21 17 21-17 21" fill="#d0bc7f" stroke="#405c52" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M0 1134q290-52 550 5t550 0 500-7v68H0Z" fill="#294e48" opacity=".72"/>
+</svg>

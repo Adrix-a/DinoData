@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470" role="img" aria-labelledby="title desc">
+  <title id="title">Tyrannosaurus rex ilustrado</title>
+  <desc id="desc">Ilustración decorativa de un tiranosaurio verde, con cola larga, brazos cortos y plantas prehistóricas.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#bdd080"/>
+      <stop offset="1" stop-color="#738c51"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#62784d"/>
+      <stop offset="1" stop-color="#344c39"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="310" cy="405" rx="266" ry="25" fill="#1a3028" opacity=".42"/>
+  <path d="M84 378c31-31 57-39 76-34-20 20-30 39-31 62-10-16-25-24-45-28Zm27-7c-5-30 0-52 15-65 4 24 2 44-5 62 12-20 28-32 49-35-10 21-26 37-48 47 25-8 47-6 67 6-25 11-50 10-78-1Z" fill="#8da963"/>
+  <path d="M510 382c7-37 23-62 49-75-4 28-15 50-33 67 20-18 43-26 70-23-19 22-41 34-68 35 25 2 44 13 57 32-30 2-56-9-77-34Z" fill="#a3b870"/>
+  <path d="M150 231c31-35 71-55 118-57l78 14 63-38 59 7 31 28-28 24-71 9-33 42c-28 27-63 42-108 43l-27 79h-37l8-79-46 1-32 77h-35l20-93-53-38-83-35 19-23 105 39Z" fill="url(#body)" stroke="#d4e09d" stroke-linejoin="round" stroke-width="5"/>
+  <path d="m365 185 49 4 40 17-40 9-38-7Z" fill="#d7dfaa" opacity=".75"/>
+  <path d="m473 185 50-12 34 15-22 25-43 5-29-14 10-19Z" fill="#bdd080" stroke="#d4e09d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m551 192 27 3-23 11-20-1Z" fill="#e0d49a"/>
+  <circle cx="530" cy="190" r="4" fill="#233c31"/>
+  <path d="m522 209 45-2-7 5-37 1Zm-120 29 23 11m-54 10 24 10m-80 0 23 12" fill="none" stroke="#425a3c" stroke-linecap="round" stroke-width="5"/>
+  <path d="m303 300-8 81m-4 0 20 1m-51 0 21 0m42-81-20 80m-4 0 20 2m-51-1 21-1" fill="none" stroke="#c7d68a" stroke-linecap="round" stroke-width="13"/>
+  <path d="m153 232-95-33-35-28 14-8 45 21 91 28" fill="#91a966" stroke="#d4e09d" stroke-linejoin="round" stroke-width="4"/>
+  <path d="m450 233 17 8m-12-13 15 8" fill="none" stroke="#435d3e" stroke-linecap="round" stroke-width="4"/>
+  <path d="M65 392h490" stroke="url(#ground)" stroke-linecap="round" stroke-width="5"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Diplodocus en una llanura jurásica</title>
+  <desc id="desc">Ilustración original de un saurópodo de cuello y cola largos entre coníferas y helechos.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9cbb9"/>
+      <stop offset="1" stop-color="#e6d9bb"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#a8ad72"/>
+      <stop offset="1" stop-color="#637953"/>
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#9a9b62"/>
+      <stop offset="1" stop-color="#495e43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <circle cx="1270" cy="205" r="95" fill="#f3e7c5" opacity=".8"/>
+  <path d="M0 690Q275 500 570 675T1100 640T1600 560V1200H0Z" fill="#82906b"/>
+  <path d="M0 820Q320 690 650 795T1280 735T1600 765V1200H0Z" fill="url(#ground)"/>
+  <g fill="#4d6549">
+    <path d="M120 790 230 360l110 430h-67l-43-185-45 185Zm1030-65 128-485 132 485h-83l-49-200-51 200Z"/>
+    <path d="M180 550h108l-40-58h-53zm918-73h129l-48-63h-37z"/>
+  </g>
+  <g fill="#667d51" opacity=".9">
+    <path d="M120 1030q-80-140-38-258 88 91 80 220 50-140 160-172-24 133-150 222 139-72 238-14-135 102-290 50Zm1180 67q-20-152 60-252 48 110 20 221 82-120 190-115-58 126-190 165 149-20 220 63-158 55-300-34Z"/>
+  </g>
+  <ellipse cx="820" cy="1002" rx="480" ry="48" fill="#314b3b" opacity=".28"/>
+  <path d="M1000 800c-10-126-46-231-94-311-56-93-72-171-37-238 24-46 71-67 130-57 43 7 76 35 81 72 5 38-25 69-69 70-35 2-59-13-67-35 21 9 44 2 47-14 4-17-12-29-34-31-30-2-53 16-61 45-18 59 12 116 62 201 78 132 117 258 115 379Z" fill="url(#body)" stroke="#354d3a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M895 636q-49-30-88-54l-149 14-137-27-167-94 18-31 185 70 119 11 163-37 124 48Z" fill="#75885b" stroke="#354d3a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M612 564q-140-16-230-82-80-58-145-58-62 0-98 31-22 20-59 13 29 48 86 47 71-2 111 28 103 77 310 83Z" fill="#718359" stroke="#354d3a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M845 812q27 114 4 200l-8 43h80l9-29q28-99 8-214m126-5q51 108 41 207l-2 47h78l2-39q7-107-29-228" fill="#65794f" stroke="#354d3a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M137 423q36-29 86-17m-3 21 13 5" fill="none" stroke="#354d3a" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="159" cy="402" r="8" fill="#253b31"/>
+  <path d="M820 1100h110m173 1h113" stroke="#e0d39d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M0 1123q290-66 560 4t550 0 490-10v83H0Z" fill="#344b38" opacity=".65"/>
+</svg>
